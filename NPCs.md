@@ -9,6 +9,7 @@ Everyone the party has met, as on the Notion NPC Gallery.
 
 ## Current arc: Estoria
 
+- [[NPCs/Aesop|Aesop]]
 - [[NPCs/Anora|Anora]]
 - [[NPCs/Brolin and Graham|Brolin and Graham]]
 - [[NPCs/Claus|Claus]]
@@ -18,6 +19,8 @@ Everyone the party has met, as on the Notion NPC Gallery.
 - [[NPCs/Pythor|Pythor]]
 - [[NPCs/Stivon|Stivon]]
 - [[NPCs/Stivona|Stivona]]
+- [[NPCs/Tassos|Tassos]]
+- [[NPCs/The Old Whisperer|The Old Whisperer]]
 - [[NPCs/Theo|Theo]]
 - [[NPCs/Thericles and Karina|Thericles and Karina]]
 - [[NPCs/Volkan|Volkan]]

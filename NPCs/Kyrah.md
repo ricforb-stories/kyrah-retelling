@@ -10,7 +10,7 @@ allegiance: "The Oracle's Circle"
 
 ## Summary
 
-A travelling poet and servant of the Oracle Versi, who gathered the party by letter and travels with them, writing down their story in gloriously terrible verse. She writes resurrection scrolls in her own blood and has brought the party back from death more than once. She has gathered eight fellowships before this one. Since the night of the Vigil she has lain unconscious at Helena's house, slowly fading. The Oracle's answer for her: blood of her blood, then sing, then hurry.
+A travelling poet and servant of the Oracle Versi, who gathered the party by letter and travels with them, writing down their story in gloriously terrible verse. She writes resurrection scrolls in her own blood and has brought the party back from death more than once. She has gathered eight fellowships before this one. Since the night of the Vigil she has lain unconscious, slowly fading; now she lies beside Volkan's forge, where the heat buys her a few days. The Oracle's answer for her: blood of her blood, then sing, then hurry. The old Whisperer hears two hearts in her.
 
 ## What the Party Knows
 
@@ -22,3 +22,4 @@ A travelling poet and servant of the Oracle Versi, who gathered the party by let
 - **Knows** of one other person chosen by the Oracle and raised by her ([[Sessions/Session 11 - With Friends Like These|Session 11 - With Friends Like These]]); that the Horn of Balmytria is in Estoria's reliquary and no one who drinks from it stays sane
 - The party believes **the goddess Kyrah** — the goddess of music, whom Kaz drank with and gave his horns to — is a different person who shares her name
 - **[[Sessions/Session 15 - A Lot of Beating for One Kiss|15]]:** Athalea told Helena that Kyrah is **the goddess of music, Pythor's sister**, and dying; Helena didn't believe it but took it to the king, and it changed nothing. At Volkan's Hall Athalea recited *"Athalea and the Sea"*; Volkan put his hammer down: *"If that's my girl… gods don't catch cold… she broke the Oath. … She knew the price."* No god will help. Versi's answer: *blood of her blood, then sing, then hurry*. Still unconscious at Helena's
+- **[[Sessions/Session 16 - Two Hearts in Her|16]]:** Carried to the old Whisperer's. Versi, by the mephit: *blood of her blood* means **her nature**. The Whisperer: ***"There are two hearts in her. One is hers, and it's very tired. The other is much older, and much slower, and it is the one that is winning. She's not ill, dears. She's in debt."*** Keep her warm: about two days, four or five somewhere very hot. Athalea laid her by Volkan's forge

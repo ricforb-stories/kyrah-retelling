@@ -6,7 +6,7 @@ race: "Medusa"
 
 ## Summary
 
-A cleric of the Children of the Sacred Serpents who never takes off his armor, because he is a medusa, cursed through an elf ancestor. Versi told him the punishment does not fit the crime and sent him to the silent guardian of Telamok to learn the curse's true nature. At the Vigil he played the Lady's champion before a thousand centaurs, died, rose, and was carried off by the walking figure; Athalea found him in an alley. He came back from the underworld a second time and means to go to the Necropolis; Stivona arrested him for saying he was cursed, and Helena has now seen him uncovered.
+A cleric of the Children of the Sacred Serpents who never takes off his armor, because he is a medusa, cursed through an elf ancestor. Versi told him the punishment does not fit the crime and sent him to the silent guardian of Telamok to learn the curse's true nature. At the Vigil he played the Lady's champion before a thousand centaurs, died, rose, and was carried off by the walking figure; Athalea found him in an alley. He came back from the underworld a second time and means to go to the Necropolis; Stivona arrested him for saying he was cursed, and Helena has now seen him uncovered. He has his armor back, has sworn the old Whisperer an oath of servitude to guide her to death's door, and is to learn the dragon rites from Aesop.
 
 ## At a Glance
 

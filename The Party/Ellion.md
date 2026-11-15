@@ -6,7 +6,7 @@ race: "Nymph (Forest)"
 
 ## Summary
 
-A forest nymph druid born from an oak, who paints his skin every day and talks to birds, trees and beasts. Versi foretold he will ride at the head of a flight of reborn dragons, and revealed that he is her kin: his grandmother was a sorceress the storm god loved. He carries her silver locket. Sent home under centaur escort after the Vigil, he came back to Estoria alone, and now carries a cursed emerald necklace from the Necropolis that keeps him from eating.
+A forest nymph druid born from an oak, who paints his skin every day and talks to birds, trees and beasts. Versi foretold he will ride at the head of a flight of reborn dragons, and revealed that he is her kin: his grandmother was a sorceress the storm god loved. He carries her silver locket. Sent home under centaur escort after the Vigil, he came back to Estoria alone, and now carries a cursed emerald necklace from the Necropolis that keeps him from eating. He saw a goatling sink into a marble floor in the city, and is following the trail of the stolen horn out of the North Gate.
 
 ## At a Glance
 

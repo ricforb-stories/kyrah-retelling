@@ -19,3 +19,4 @@ Thericles keeps a vineyard outside Estoria that still thrives in the drought. Hi
 - Tavern rumor: teenagers across the region have been disappearing
 - [[The Party/Athalea|Athalea]] promised to look for her, and connected it to her prophecy (Demetria, *the darkest parts of the forest*)
 - **[[Sessions/Session 14 - Ladies and Gentlemen, the Oracle's Chosen|14]]:** Stivon: young people keep disappearing in the old woods, mostly kids and apprentices; *something is nesting there*; a search party found no traces. Estoria's own **young healer** vanished a week ago; her grandmother, nearly blind and deaf, was training her as the next *Whisperer*
+- **[[Sessions/Session 16 - Two Hearts in Her|16]]:** The guard escorting the party: the disappearances began about two weeks ago with the vineyard man's daughter. Kaz smelled an older Estorian vintage, not made for five years, in the wine spilled at the Dragon Shrine, and thinks the winemaker might help

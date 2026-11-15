@@ -6,7 +6,7 @@ race: "Minotaur"
 
 ## Summary
 
-A seven-foot minotaur barbarian, son of Pythor, God of Battle, who calls him Camille. He hunts the green dragon that carried off his mother, and has sworn to his father not to free his half-sister Anora, the city's promised sacrifice; Pythor's hammer is his if she is saved. He has lost his horn twice, never lets go of his club Betsy, and was kissed by Stivona. He announced their wedding; her mother Helena beat him to his last breath, dismissed him from the guard and forbade him her daughter. His grandfather Volkan will forge for him.
+A seven-foot minotaur barbarian, son of Pythor, God of Battle, who calls him Camille. He hunts the green dragon that carried off his mother, and has sworn to his father not to free his half-sister Anora, the city's promised sacrifice; Pythor's hammer is his if she is saved. He has lost his horn twice, never lets go of his club Betsy, and was kissed by Stivona. He announced their wedding; her mother Helena beat him to his last breath, dismissed him from the guard and forbade him her daughter. His grandfather Volkan will forge for him. Stivon has forgiven the ten gold he owed, and slapped him again for being oiled by a man.
 
 ## At a Glance
 
