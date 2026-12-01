@@ -117,7 +117,7 @@ The Order of Sydon has **seven captains**. They were coming to the palace in two
 
 ### Whose Villain
 
-Pythor asked their names at last. Kazak. Ellion. Athalea. Darius. The helmet stayed on. *"They have the spirit for battle. I adore that."* *"You terrorize my heart already, my dear Athalea."* To Darius: *"My boy, what is your skin condition? Is it treatable?"*
+Pythor asked their names at last. Kazak. Ellion. Athalea. Darius. The helmet stayed on. *"They have the spirit for battle. I adore that."* *"You terrorize my heart already, my dear Athalea."* To Ellion: *"My boy, what is your skin condition? Is it treatable?"*
 
 Then Athalea asked the god of battle a question. Every child loves their parents, Pythor had said, unless the parents did something heinous. What is a battlefield, she asked, but people with pointy sticks making holes in each other? Isn't it heinous to kill a great many people so as to push the locals out and make room for the people you came in with? *"Depending on whose perspective you're looking at it from."* She is the one meant to hold the memory of her tribe, she said, and her tribe's history long predates the Five. Some of those stories are very bloody, and not glamorous for the gods. People like her, cast out of the places they were born, and slaughtered in the process.
 

@@ -245,7 +245,7 @@ And Kaz had had a weird dream. Someone had said something they shouldn't have, a
 
 At the palace he told the guards he was one of the Oracle's chosen and needed to see the king, and ran inside, with Athalea on his shoulder.
 
-Behind them a crowd had gathered at the palace gates. A man in his underwear was screaming at the guards to let him in. Someone else was screaming that he was the Oracle's chosen. And Darius, who had followed the noise, announced that he was also one of the Oracle's chosen, and that he usually wore the armor, and that they had never seen his face before. The crowd took it for a flash mob. Darius began, very slowly, to back away into it, and went to the theater.
+Behind them a crowd had gathered at the palace gates. A man in his underwear was screaming at the guards to let him in. Someone else was screaming that he was the Oracle's chosen. And Darius, who had joined the chase, announced that he was also one of the Oracle's chosen, and that he usually wore the armor, and that they had never seen his face before. The crowd took it for a flash mob. Darius began, very slowly, to back away into it, and went to the theater.
 
 ### The Spider and the Fountain
 
@@ -320,7 +320,7 @@ Ellion set the necklace down beside him on the edge of the fountain. It was very
 - [[The Party/Darius|Darius]] woke blind, bleeding, smelling of piss, bitten by his own snake, and nearly died again. Athalea found him in an alley by the north wall at 2 a.m., healed him, cut the turban off his neck, and fetched him a crop-top armor, a long shirt and a rusty bucket from the theater's wardrobe. *"I like ground."*
 - At the code black meeting Kaz called for giant crossbows and let the guard believe the Titan was **Athalea's magic**. *"You're not such a useless bastard as you were before."* In the hallway, **Stivona told Kaz how she felt, and kissed him**. Someone saw
 - All four dreamed the same dream (the player in the mask, the strings, *"What did you think listening was?"*), then their own: Athalea the last siren chick on the empty cliffs; Ellion the centaur in the pit (*Hide*) and the woman with the mountain flower; Kaz *"Little slips… a whole herd knows which girl to look for"* and the calf counting days; Darius the boy in the cellar
-- Morning: Stivon hit Kaz in the face with a shield (natural 20, 14 damage): *"You kissed my sister."* Kaz ran for the palace, drinking from two bottles, chased by Stivon in his underwear, with a crowd behind them: *"Ladies and gentlemen, the Oracle's chosen!"*
+- Morning: Stivon hit Kaz in the face with a shield (natural 20, 14 damage): *"You kissed my sister."* Kaz ran for the palace, drinking from two bottles, chased by Stivon in his underwear, with Darius in his bucket and a crowd behind them: *"Ladies and gentlemen, the Oracle's chosen!"*
 - Ellion came in as a spider, failed to charm his way through the guards' cordon, and sat by a fountain
 - [[NPCs/Anora|Anora]] in her cell: *"So people know I'm here."* She has heard the Titan was Athalea's illusion; the horn they must drink from is part of Estoria's relic hoard; she still wants to meet her champion
 - Kaz sniffed out Pythor's door (royal guards, no answer) and then Helena's, who is in a war council for half an hour. Kaz waits there; Athalea goes for Darius and Ellion. Darius waits at the amphitheater

@@ -6,7 +6,7 @@ race: "Siren"
 
 ## Summary
 
-A siren bard whose whole flock vanished while she was away, leaving her suspected of their deaths and half-believed mad. Versi told her they may yet be saved, and pointed her toward Versi's sister Demetria in the darkest part of the forest. She is the party's voice, healer and keeper of rites, and is fighting for the unconscious Kyrah: she has told Helena and Volkan that Kyrah is the goddess of music, and Versi has answered her: blood of her blood, then sing, then hurry. She laid Kyrah beside Volkan's forge to buy her days, and is following a ball of yarn after the stolen Horn of Balmytria.
+A siren bard whose whole flock vanished while she was away, leaving her suspected of their deaths and half-believed mad. Versi told her they may yet be saved, and pointed her toward Versi's sister Demetria in the darkest part of the forest. She is the party's voice, healer and keeper of rites, and is fighting for the unconscious Kyrah: she has told Helena and Volkan that Kyrah is the goddess of music, and Versi has answered her: blood of her blood, then sing, then hurry. She laid Kyrah beside Volkan's forge to buy her days, and is following the old Whisperer's yarn after the stolen Horn of Balmytria: into the steppe, where a cyclops boulder buried her, and into the Oldwoods, where she crawled alone through a root tunnel to a druid circle and found a lost temple of the Gygans.
 
 ## At a Glance
 

@@ -16,6 +16,7 @@ Everyone the party has met, as on the Notion NPC Gallery.
 - [[NPCs/Gallios|Gallios]]
 - [[NPCs/Helena|Helena]]
 - [[NPCs/Hylonome|Hylonome]]
+- [[NPCs/Marsel|Marsel]]
 - [[NPCs/Pythor|Pythor]]
 - [[NPCs/Stivon|Stivon]]
 - [[NPCs/Stivona|Stivona]]

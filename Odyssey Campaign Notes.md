@@ -22,3 +22,4 @@
 - [[Sessions/Session 15 - A Lot of Beating for One Kiss|Session 15 - A Lot of Beating for One Kiss]]
 - [[Sessions/Session 16 - Two Hearts in Her|Session 16 - Two Hearts in Her]]
 - [[Sessions/Session 17 - Follow the Yarn|Session 17 - Follow the Yarn]]
+- [[Sessions/Session 18 - This Is the Way|Session 18 - This Is the Way]]
