@@ -23,3 +23,4 @@
 - [[Sessions/Session 16 - Two Hearts in Her|Session 16 - Two Hearts in Her]]
 - [[Sessions/Session 17 - Follow the Yarn|Session 17 - Follow the Yarn]]
 - [[Sessions/Session 18 - This Is the Way|Session 18 - This Is the Way]]
+- [[Sessions/Session 19 - They're Just Sleeping|Session 19 - They're Just Sleeping]]
