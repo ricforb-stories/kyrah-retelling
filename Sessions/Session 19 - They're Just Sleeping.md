@@ -105,7 +105,7 @@ Two more jumped out of the bushes and threw rocks at Kaz. The first missed, and 
 
 The boy in Athalea's arms suddenly went limp, like a ragged doll. He was unconscious, but his eyes were open and glassy. She flew him up to the ledge by the mirror and hid him there, out of the light: the safest place for a human down here. He was a skinny teenager, not starved, with a torn tunic and scraped knees and elbows.
 
-Kaz brought down a third goatling and planted himself in the corridor so the rest couldn't get past him. One ran right up to Darius, looked him dead in the eye and shouted, *"Mother! One of them is named Darius!"* Another: *"There are four of them here! A minotaur! A dryad! A bird!"*
+Kaz brought down a third goatling and planted himself in the corridor so the rest couldn't get past him, calling for help: *"Darius, get in here and help me with them!"* One goatling heard it, ran right up to Darius, looked him dead in the eye and shouted, *"Mother! One of them is named Darius!"* Another: *"There are four of them here! A minotaur! A dryad! A bird!"*
 
 Kaz tried something unorthodox and talked to them. *"All right, kids, I think we got up on the wrong foot. Can you just calm down here and talk it out without any more violence? All your siblings are fine, they're just sleeping."*
 
@@ -115,7 +115,7 @@ One of the goatlings squinted at Darius, put its shoulder to the wall and pushed
 
 Inside was a small stone chamber that had been made warm and comfortable with feather pillows and animal skins. A bronze lantern hung from the ceiling, bathing the room in flickering golden light, and aromatic smoke rose from a brass censer, though it didn't quite hide the smell of goats. More goatlings lay sleeping around the room, and the one that had run in was tugging at the sleeve of a young girl, or something that looked like one, pointing at the doorway.
 
-Darius stood in the doorway, a goatling lying senseless at his feet, and said they didn't want to hurt anyone, and he was sorry to interrupt. It didn't quite compute. The girl recoiled, looked at his feet, at his face, at his feet again, backed away, and shook first one heap of skins and then another. Two [[NPCs/The Hoofed Women|women]] rose from them. They had been sleeping in short dresses, and their legs ended in hooves.
+Darius stood in the doorway, a goatling lying senseless at his feet, and said they didn't want to hurt anyone, and he was sorry to interrupt. Coming from a man standing over a senseless goatling, it didn't sound true. The girl recoiled, looked at his feet, at his face, at his feet again, backed away, and shook first one heap of skins and then another. Two [[NPCs/The Hoofed Women|women]] rose from them. They had been sleeping in short dresses, and their legs ended in hooves.
 
 The girl pointed at Darius. *"Intruders!"* Then she pointed down at the goatling lying at his feet.
 
@@ -134,5 +134,5 @@ The girl pointed at Darius. *"Intruders!"* Then she pointed down at the goatling
 - The party voted for the pool; Ellion's fire and stone both floated for three seconds and sank
 - Athalea flew down Sydon's shaft instead and found a tunnel of still roots; the party followed the beam down without breaking it, [[The Party/Xhazag (Kaz)|Kaz]] tying off the rope
 - In a garden cave under the temple, two goatlings were chasing a terrified boy round a great tree stump. Kaz knocked out three goatlings, Athalea grabbed the boy, who went limp with his eyes open, and hid him by the mirror; Kaz took goatling poop between the brows
-- A goatling ran for *"Mother!"* down a corridor of six-armed mosaics; Kaz told the rest their siblings were just sleeping
+- A goatling ran for *"Mother!"* down a corridor of six-armed mosaics; another heard Kaz call for Darius and shouted his name for Mother; Kaz told the rest their siblings were just sleeping
 - Two goatlings escaped through a hidden door into a warm chamber of sleeping goatlings, where a girl woke two hoofed women and pointed at Darius: *"Intruders!"*
