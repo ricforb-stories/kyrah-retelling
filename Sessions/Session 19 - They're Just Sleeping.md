@@ -115,7 +115,7 @@ One of the goatlings squinted at Darius, put its shoulder to the wall and pushed
 
 Inside was a small stone chamber that had been made warm and comfortable with feather pillows and animal skins. A bronze lantern hung from the ceiling, bathing the room in flickering golden light, and aromatic smoke rose from a brass censer, though it didn't quite hide the smell of goats. More goatlings lay sleeping around the room, and the one that had run in was tugging at the sleeve of a young girl, or something that looked like one, pointing at the doorway.
 
-Darius stood in the doorway, a goatling lying senseless at his feet, and said they didn't want to hurt anyone, and he was sorry to interrupt. Coming from a man standing over a senseless goatling, it didn't sound true. The girl recoiled, looked at his feet, at his face, at his feet again, backed away, and shook first one heap of skins and then another. Two [[NPCs/The Hoofed Women|women]] rose from them. They had been sleeping in short dresses, and their legs ended in hooves.
+Darius stood in the doorway, a goatling lying senseless at his feet, and said they didn't want to hurt anyone, and he was sorry to interrupt. Coming from a man standing over a senseless goatling, it didn't sound true. The girl recoiled, looked at his feet, at his face, at his feet again, backed away, and shook first one heap of skins and then another. Two [[NPCs/The Maenads|women]] rose from them. They had been sleeping in short dresses, and their legs ended in hooves.
 
 The girl pointed at Darius. *"Intruders!"* Then she pointed down at the goatling lying at his feet.
 

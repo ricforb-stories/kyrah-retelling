@@ -10,7 +10,7 @@ allegiance: "Common Folk"
 
 ## Summary
 
-A skinny teenager in a torn tunic, with scraped knees and elbows, whom two goatlings were chasing round a great tree stump in the garden under the Mossy Temple. Athalea pulled him away, and he went limp in her arms, unconscious with his eyes open. She hid him on the ledge by the mirror.
+A skinny teenager in a torn tunic, with scraped knees and elbows, whom two goatlings were chasing round a great tree stump in the garden under the Mossy Temple. Athalea pulled him away, and he went limp in her arms, unconscious with his eyes open. She hid him on the ledge by the mirror. He is awake but doesn't respond to anything, and his pupils don't react to light.
 
 ## What the Party Knows
 
@@ -18,3 +18,4 @@ A skinny teenager in a torn tunic, with scraped knees and elbows, whom two goatl
 - [[The Party/Athalea|Athalea]] grabbed him and dragged him into the bushes; he thrashed, then went limp like a ragged doll, eyes open and glassy
 - Thin but not starved; torn tunic, scraped knees and elbows
 - Athalea flew him up to the ledge by the mirror and hid him there, out of the light
+- [[The Party/Athalea|Athalea]] checked him: not unconscious, breathing calm but not asleep, unresponsive, pupils widened and not reacting to light. She propped him against the wall with half a loaf and dried meat ([[Sessions/Session 20 - Not Intruders, Dear|Session 20]])
